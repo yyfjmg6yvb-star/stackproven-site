@@ -2,6 +2,15 @@
 
 > Hands-on reviews and comparisons of business software for small agencies and consultancies (2–20 people). Every tool is tested on real client work; every guide gives a clear verdict, real pricing, and a low-risk way to test the recommendation.
 
+## Categories
+
+- [CRM guides](https://stackproven.com/articles/crm/): 9 guides comparing HubSpot, Zoho and GoHighLevel for small agencies.
+- [SEO & AI visibility guides](https://stackproven.com/articles/seo-tools/): 9 guides comparing Semrush and Ahrefs and covering AI-answer visibility tracking.
+- [Project management guides](https://stackproven.com/articles/project-management/): 6 guides comparing Notion and ClickUp for agency work.
+- [Email & automation guides](https://stackproven.com/articles/email-automation/): 7 guides comparing GetResponse, Mailchimp, Kit and ClickFunnels.
+- [Website builder guides](https://stackproven.com/articles/websites/): 4 guides comparing Webflow, WordPress and Framer.
+- [AI stack guides](https://stackproven.com/articles/ai-stack/): 5 guides on the full AI tooling stack and real costs.
+
 ## Guides
 
 - [The AI software stack for a small agency in 2026](https://stackproven.com/articles/ai-software-stack-small-agency-2026.html): The complete five-layer stack with real monthly costs (£250–£500 for five people).
